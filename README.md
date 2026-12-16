@@ -69,6 +69,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0141-linked-list-cycle) |
+| [0264-ugly-number-ii](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0409-longest-palindrome](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0409-longest-palindrome) |
 | [0645-set-mismatch](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0645-set-mismatch) |
 | [0697-degree-of-an-array](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0697-degree-of-an-array) |
@@ -85,6 +86,7 @@
 | [0066-plus-one](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0066-plus-one) |
 | [0089-gray-code](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0096-unique-binary-search-trees) |
+| [0264-ugly-number-ii](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0273-integer-to-english-words](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0273-integer-to-english-words) |
 | [0292-nim-game](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0292-nim-game) |
 | [0313-super-ugly-number](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0313-super-ugly-number) |
@@ -223,6 +225,7 @@
 | [0131-palindrome-partitioning](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0198-house-robber) |
+| [0264-ugly-number-ii](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0313-super-ugly-number](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0313-super-ugly-number) |
 | [0338-counting-bits](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0392-is-subsequence) |
@@ -371,6 +374,7 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0264-ugly-number-ii](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0912-sort-an-array](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0912-sort-an-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/2025ucp1548-lab/Leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
