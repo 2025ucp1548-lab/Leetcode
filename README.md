@@ -87,6 +87,7 @@
 | [0066-plus-one](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0066-plus-one) |
 | [0089-gray-code](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0096-unique-binary-search-trees) |
+| [0233-number-of-digit-one](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0233-number-of-digit-one) |
 | [0264-ugly-number-ii](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0273-integer-to-english-words](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0273-integer-to-english-words) |
 | [0292-nim-game](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0292-nim-game) |
@@ -174,6 +175,7 @@
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0050-powx-n) |
+| [0233-number-of-digit-one](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0233-number-of-digit-one) |
 | [0273-integer-to-english-words](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0273-integer-to-english-words) |
 | [0342-power-of-four](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0342-power-of-four) |
 ## String
@@ -227,6 +229,7 @@
 | [0131-palindrome-partitioning](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0198-house-robber) |
+| [0233-number-of-digit-one](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0233-number-of-digit-one) |
 | [0264-ugly-number-ii](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0313-super-ugly-number](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0313-super-ugly-number) |
 | [0338-counting-bits](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0338-counting-bits) |
