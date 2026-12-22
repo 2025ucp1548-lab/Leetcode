@@ -96,6 +96,7 @@
 | [0292-nim-game](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0292-nim-game) |
 | [0313-super-ugly-number](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0313-super-ugly-number) |
 | [0342-power-of-four](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0342-power-of-four) |
+| [0365-water-and-jug-problem](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [0372-super-pow](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0372-super-pow) |
 | [0412-fizz-buzz](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0415-add-strings) |
@@ -331,6 +332,7 @@
 | [0099-recover-binary-search-tree](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0099-recover-binary-search-tree) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0226-invert-binary-tree](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0365-water-and-jug-problem](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [0404-sum-of-left-leaves](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0404-sum-of-left-leaves) |
 | [1382-balance-a-binary-search-tree](https://github.com/2025ucp1548-lab/Leetcode/tree/master/1382-balance-a-binary-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/2025ucp1548-lab/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -339,6 +341,7 @@
 | ------- |
 | [0226-invert-binary-tree](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0322-coin-change) |
+| [0365-water-and-jug-problem](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [0404-sum-of-left-leaves](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0404-sum-of-left-leaves) |
 ## Binary Tree
 |  |
@@ -442,10 +445,12 @@
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 ## Geometry
 |  |
@@ -561,4 +566,12 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0322-coin-change) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
