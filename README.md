@@ -97,6 +97,7 @@
 | [0273-integer-to-english-words](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0273-integer-to-english-words) |
 | [0292-nim-game](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0292-nim-game) |
 | [0313-super-ugly-number](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0342-power-of-four) |
 | [0365-water-and-jug-problem](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [0372-super-pow](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0372-super-pow) |
@@ -156,6 +157,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/2025ucp1548-lab/Leetcode/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
