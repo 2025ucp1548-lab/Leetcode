@@ -107,6 +107,7 @@
 | [0441-arranging-coins](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0441-arranging-coins) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0728-self-dividing-numbers) |
 | [0877-stone-game](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0877-stone-game) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
@@ -179,6 +180,7 @@
 | [0338-counting-bits](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0342-power-of-four) |
 | [0645-set-mismatch](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1486-xor-operation-in-an-array](https://github.com/2025ucp1548-lab/Leetcode/tree/master/1486-xor-operation-in-an-array) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/2025ucp1548-lab/Leetcode/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/2025ucp1548-lab/Leetcode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
@@ -344,6 +346,7 @@
 | [0226-invert-binary-tree](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0365-water-and-jug-problem](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [0404-sum-of-left-leaves](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0404-sum-of-left-leaves) |
+| [0672-bulb-switcher-ii](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1382-balance-a-binary-search-tree](https://github.com/2025ucp1548-lab/Leetcode/tree/master/1382-balance-a-binary-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/2025ucp1548-lab/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Breadth-First Search
@@ -353,6 +356,7 @@
 | [0322-coin-change](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0322-coin-change) |
 | [0365-water-and-jug-problem](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [0404-sum-of-left-leaves](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0404-sum-of-left-leaves) |
+| [0672-bulb-switcher-ii](https://github.com/2025ucp1548-lab/Leetcode/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
